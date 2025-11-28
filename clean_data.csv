@@ -1,0 +1,501 @@
+,Order_ID,Food_Item,Category,Quantity,Price,Payment_Method,Order_Time,Hour,Unit_Price
+0,2268,Pasta,Main,5,16.52,Cash,2025-02-02 14:28:41,14,3.3
+1,3082,Brownie,Dessert,4,17.27,Debit Card,2025-06-08 10:57:47,10,4.32
+2,3160,Pasta,Main,1,3.37,Credit Card,2025-03-04 07:41:41,7,3.37
+3,1272,Pasta,Main,5,2.2,Online Payment,2025-05-15 12:43:45,12,0.44
+4,9447,Soup,Starter,1,12.23,Cash,2025-03-15 14:25:56,14,12.23
+5,1587,Brownie,Dessert,5,7.39,Credit Card,2025-04-12 05:49:18,5,1.48
+6,2834,Soup,Starter,3,8.31,Credit Card,2025-06-20 18:19:56,18,2.77
+7,4514,Soup,Starter,4,2.28,Cash,2025-05-30 09:24:15,9,0.57
+8,3946,Pasta,Main,1,13.05,Credit Card,2025-06-03 01:41:32,1,13.05
+9,3174,Cake,Dessert,4,19.48,Cash,2025-07-18 00:59:40,0,4.87
+10,8018,Burger,Main,5,11.79,Debit Card,2025-04-28 08:09:19,8,2.36
+11,5134,Cake,Dessert,1,20.73,Online Payment,2025-02-05 00:34:29,0,20.73
+12,5409,Ice Cream,Dessert,5,4.77,Cash,2025-04-28 08:32:14,8,0.95
+13,4626,Fries,Starter,3,3.44,Credit Card,2025-05-05 08:56:44,8,1.15
+14,4390,Pizza,Main,1,4.84,Cash,2025-04-22 02:38:14,2,4.84
+15,9040,Cake,Dessert,5,19.49,Cash,2025-05-21 14:35:14,14,3.9
+16,5649,Salad,Starter,4,21.98,Online Payment,2025-03-14 15:47:32,15,5.5
+17,7756,Brownie,Dessert,1,21.83,Credit Card,2025-07-26 08:22:01,8,21.83
+18,2857,Salad,Starter,4,4.72,Debit Card,2025-04-22 19:43:14,19,1.18
+19,8170,Pasta,Main,3,21.48,Cash,2025-05-28 17:07:49,17,7.16
+20,2933,Fries,Starter,3,20.78,Credit Card,2025-07-30 03:53:09,3,6.93
+21,3742,Burger,Main,2,10.81,Cash,2025-02-20 09:20:17,9,5.4
+22,8664,Burger,Main,5,19.78,Debit Card,2025-05-20 16:56:15,16,3.96
+23,9769,Burger,Main,2,17.22,Cash,2025-05-28 22:37:55,22,8.61
+24,9125,Fries,Starter,3,16.68,Online Payment,2025-08-04 13:08:16,13,5.56
+25,1486,Fries,Starter,3,15.77,Debit Card,2025-07-11 07:28:29,7,5.26
+26,4707,Soup,Starter,3,24.45,Cash,2025-08-06 13:59:04,13,8.15
+27,1964,Soup,Starter,3,9.86,Cash,2025-01-28 08:49:22,8,3.29
+28,6828,Salad,Starter,4,7.64,Cash,2025-03-02 10:16:01,10,1.91
+29,2651,Soup,Starter,3,24.99,Online Payment,2025-03-14 12:34:52,12,8.33
+30,1088,Ice Cream,Dessert,1,14.82,Cash,2025-04-12 10:21:40,10,14.82
+31,6841,Brownie,Dessert,5,5.97,Credit Card,2025-08-12 09:36:10,9,1.19
+32,7606,Pizza,Main,3,19.67,Debit Card,2025-02-18 20:11:08,20,6.56
+33,7720,Cake,Dessert,1,22.1,Debit Card,2025-01-25 12:55:55,12,22.1
+34,9332,Soup,Starter,3,14.6,Online Payment,2025-01-21 23:18:26,23,4.87
+35,7106,Salad,Starter,5,17.38,Cash,2025-06-21 22:04:03,22,3.48
+36,3007,Ice Cream,Dessert,5,10.42,Online Payment,2025-03-11 15:50:55,15,2.08
+37,4081,Cake,Dessert,5,17.18,Online Payment,2025-03-26 08:57:40,8,3.44
+38,7215,Soup,Starter,1,14.27,Cash,2025-07-30 19:02:58,19,14.27
+39,8800,Soup,Starter,1,21.58,Cash,2025-06-26 13:08:04,13,21.58
+40,2121,Burger,Main,1,22.48,Online Payment,2025-06-17 13:26:01,13,22.48
+41,2187,Salad,Starter,2,12.43,Cash,2025-06-05 03:05:12,3,6.22
+42,9709,Cake,Dessert,4,21.78,Cash,2025-06-20 22:28:53,22,5.44
+43,9211,Pizza,Main,5,6.59,Cash,2025-08-05 22:33:42,22,1.32
+44,9271,Salad,Starter,1,7.31,Debit Card,2025-05-15 13:59:45,13,7.31
+45,4925,Brownie,Dessert,5,12.99,Online Payment,2025-06-26 13:27:06,13,2.6
+46,4142,Ice Cream,Dessert,2,4.37,Online Payment,2025-05-01 01:41:15,1,2.18
+47,9859,Ice Cream,Dessert,5,10.01,Credit Card,2025-03-24 13:55:08,13,2.0
+48,2951,Fries,Starter,3,22.14,Credit Card,2025-08-07 14:43:45,14,7.38
+49,9086,Soup,Starter,1,10.32,Online Payment,2025-08-14 07:20:06,7,10.32
+50,4055,Salad,Starter,1,10.79,Credit Card,2025-05-09 05:40:15,5,10.79
+51,1684,Cake,Dessert,3,5.18,Debit Card,2025-01-27 14:30:34,14,1.73
+52,9428,Salad,Starter,5,3.53,Debit Card,2025-02-20 07:16:55,7,0.71
+53,7605,Pasta,Main,4,23.55,Credit Card,2025-07-13 12:42:17,12,5.89
+54,6565,Cake,Dessert,4,6.61,Debit Card,2025-05-30 18:14:36,18,1.65
+55,6309,Salad,Starter,5,15.44,Online Payment,2025-08-01 17:25:44,17,3.09
+56,7930,Brownie,Dessert,3,15.07,Cash,2025-04-24 12:27:11,12,5.02
+57,1430,Soup,Starter,1,17.38,Credit Card,2025-06-09 09:53:31,9,17.38
+58,8321,Fries,Starter,1,19.75,Cash,2025-07-27 05:02:24,5,19.75
+59,2447,Brownie,Dessert,2,10.24,Debit Card,2025-02-10 13:04:34,13,5.12
+60,6306,Brownie,Dessert,1,12.0,Cash,2025-07-01 06:54:28,6,12.0
+61,6257,Salad,Starter,5,14.18,Credit Card,2025-03-25 08:30:27,8,2.84
+62,4860,Ice Cream,Dessert,3,8.02,Debit Card,2025-02-01 04:21:21,4,2.67
+63,2013,Burger,Main,4,9.02,Debit Card,2025-04-13 21:22:50,21,2.26
+64,3257,Brownie,Dessert,5,12.07,Online Payment,2025-06-10 04:12:29,4,2.41
+65,6815,Cake,Dessert,4,10.62,Online Payment,2025-01-18 02:30:54,2,2.66
+66,6857,Salad,Starter,4,13.08,Debit Card,2025-05-20 12:34:58,12,3.27
+67,8996,Fries,Starter,4,7.58,Cash,2025-05-04 07:28:26,7,1.9
+68,9485,Cake,Dessert,3,5.33,Online Payment,2025-05-13 20:32:40,20,1.78
+69,2535,Pasta,Main,2,4.9,Online Payment,2025-02-12 05:00:14,5,2.45
+70,7940,Cake,Dessert,4,3.79,Online Payment,2025-08-14 05:17:35,5,0.95
+71,7805,Ice Cream,Dessert,1,17.82,Debit Card,2025-04-13 05:56:05,5,17.82
+72,7314,Pizza,Main,2,9.13,Cash,2025-05-07 18:24:56,18,4.57
+73,2234,Brownie,Dessert,3,21.28,Debit Card,2025-08-01 16:44:35,16,7.09
+74,8445,Brownie,Dessert,3,6.18,Cash,2025-01-22 11:31:53,11,2.06
+75,8612,Fries,Starter,4,6.95,Credit Card,2025-04-22 09:03:09,9,1.74
+76,7716,Ice Cream,Dessert,3,19.07,Online Payment,2025-02-04 19:58:57,19,6.36
+77,2838,Pizza,Main,4,17.14,Debit Card,2025-07-27 14:30:12,14,4.28
+78,6498,Soup,Starter,2,9.87,Cash,2025-02-25 11:41:54,11,4.93
+79,2151,Salad,Starter,4,4.45,Cash,2025-07-12 08:38:11,8,1.11
+80,7161,Brownie,Dessert,4,22.68,Online Payment,2025-02-10 02:47:14,2,5.67
+81,8984,Brownie,Dessert,4,17.02,Credit Card,2025-06-04 07:16:43,7,4.26
+82,3940,Pasta,Main,1,5.41,Credit Card,2025-05-29 05:00:15,5,5.41
+83,4859,Salad,Starter,3,9.52,Cash,2025-04-12 14:32:05,14,3.17
+84,4144,Fries,Starter,2,3.8,Cash,2025-02-26 20:30:07,20,1.9
+85,7570,Burger,Main,4,21.01,Debit Card,2025-05-08 12:15:52,12,5.25
+86,6353,Brownie,Dessert,1,19.99,Debit Card,2025-05-05 20:34:34,20,19.99
+87,9325,Ice Cream,Dessert,4,19.48,Cash,2025-03-12 08:06:31,8,4.87
+88,7972,Cake,Dessert,1,17.86,Cash,2025-03-25 05:17:32,5,17.86
+89,5758,Salad,Starter,1,15.57,Cash,2025-07-27 06:08:47,6,15.57
+90,1616,Cake,Dessert,2,16.45,Credit Card,2025-05-03 14:33:30,14,8.22
+91,5924,Salad,Starter,3,3.84,Online Payment,2025-05-22 04:02:15,4,1.28
+92,5982,Ice Cream,Dessert,3,17.1,Cash,2025-05-07 08:42:03,8,5.7
+93,8278,Brownie,Dessert,3,18.95,Credit Card,2025-02-02 02:30:15,2,6.32
+94,6080,Cake,Dessert,5,20.81,Debit Card,2025-02-17 09:39:24,9,4.16
+95,4056,Pizza,Main,4,15.11,Online Payment,2025-06-20 22:05:01,22,3.78
+96,8091,Fries,Starter,5,9.49,Cash,2025-05-23 04:28:08,4,1.9
+97,7043,Fries,Starter,2,5.93,Credit Card,2025-06-21 19:24:43,19,2.96
+98,1816,Brownie,Dessert,3,21.93,Cash,2025-04-09 19:56:32,19,7.31
+99,4827,Soup,Starter,2,13.38,Debit Card,2025-04-23 19:18:32,19,6.69
+100,7636,Pasta,Main,4,18.54,Credit Card,2025-06-11 03:33:09,3,4.64
+101,6721,Salad,Starter,5,5.87,Cash,2025-06-05 12:22:54,12,1.17
+102,1278,Salad,Starter,3,8.7,Cash,2025-04-05 12:33:55,12,2.9
+103,5594,Ice Cream,Dessert,5,16.81,Online Payment,2025-02-06 00:27:13,0,3.36
+104,5954,Pasta,Main,3,6.4,Debit Card,2025-03-23 16:44:20,16,2.13
+105,3308,Pizza,Main,4,8.66,Cash,2025-03-10 07:08:28,7,2.16
+106,9276,Salad,Starter,4,21.35,Debit Card,2025-04-20 11:28:39,11,5.34
+107,4011,Pizza,Main,1,6.17,Credit Card,2025-05-28 15:15:26,15,6.17
+108,8874,Pizza,Main,1,23.88,Cash,2025-07-05 03:18:03,3,23.88
+109,8824,Burger,Main,4,4.68,Cash,2025-05-08 13:37:54,13,1.17
+110,6823,Cake,Dessert,4,10.8,Credit Card,2025-02-20 18:15:15,18,2.7
+111,7479,Burger,Main,5,10.93,Debit Card,2025-05-15 19:57:46,19,2.19
+112,6622,Cake,Dessert,4,3.47,Debit Card,2025-06-20 23:52:25,23,0.87
+113,5624,Pasta,Main,5,20.07,Credit Card,2025-04-04 16:28:30,16,4.01
+114,3244,Burger,Main,5,2.35,Credit Card,2025-02-28 14:37:14,14,0.47
+115,6592,Fries,Starter,1,8.88,Online Payment,2025-05-20 11:46:06,11,8.88
+116,3652,Salad,Starter,5,21.85,Credit Card,2025-03-10 07:36:28,7,4.37
+117,8051,Burger,Main,3,22.52,Credit Card,2025-08-12 11:08:52,11,7.51
+118,9739,Cake,Dessert,5,19.65,Credit Card,2025-03-14 05:55:57,5,3.93
+119,9126,Brownie,Dessert,5,23.28,Credit Card,2025-01-05 06:31:17,6,4.66
+120,1770,Brownie,Dessert,1,20.5,Online Payment,2025-03-29 05:22:33,5,20.5
+121,9240,Brownie,Dessert,5,7.57,Debit Card,2025-08-01 08:53:34,8,1.51
+122,8168,Salad,Starter,2,5.95,Credit Card,2025-02-02 01:44:49,1,2.98
+123,6967,Pizza,Main,2,2.17,Debit Card,2025-05-19 15:47:44,15,1.08
+124,9764,Pizza,Main,5,18.14,Debit Card,2025-07-08 04:59:34,4,3.63
+125,3017,Ice Cream,Dessert,1,14.93,Debit Card,2025-04-04 11:08:06,11,14.93
+126,8430,Ice Cream,Dessert,1,4.1,Cash,2025-08-01 20:43:44,20,4.1
+127,6443,Pasta,Main,1,7.93,Cash,2025-06-27 01:59:01,1,7.93
+128,5320,Fries,Starter,3,5.49,Online Payment,2025-06-27 03:50:14,3,1.83
+129,9963,Pasta,Main,4,3.07,Debit Card,2025-02-05 21:59:57,21,0.77
+130,8629,Burger,Main,1,9.28,Debit Card,2025-01-07 07:38:02,7,9.28
+131,6802,Salad,Starter,2,8.41,Credit Card,2025-07-21 00:43:24,0,4.2
+132,3953,Salad,Starter,4,13.31,Debit Card,2025-07-19 01:52:14,1,3.33
+133,3982,Soup,Starter,4,21.02,Debit Card,2025-04-20 11:23:52,11,5.26
+134,7240,Ice Cream,Dessert,4,19.19,Online Payment,2025-04-27 20:03:06,20,4.8
+135,6404,Brownie,Dessert,5,16.54,Cash,2025-03-06 19:30:38,19,3.31
+136,2430,Cake,Dessert,1,10.69,Debit Card,2025-05-04 11:36:34,11,10.69
+137,4728,Brownie,Dessert,1,22.89,Cash,2025-06-26 21:34:35,21,22.89
+138,2261,Soup,Starter,2,12.87,Cash,2025-01-16 05:53:32,5,6.44
+139,8382,Pizza,Main,3,6.65,Credit Card,2025-07-29 07:04:35,7,2.22
+140,2110,Soup,Starter,1,20.0,Cash,2025-05-21 21:54:55,21,20.0
+141,5394,Brownie,Dessert,3,2.16,Online Payment,2025-05-27 19:19:46,19,0.72
+142,5411,Pizza,Main,1,2.46,Online Payment,2025-05-22 17:00:20,17,2.46
+143,9087,Brownie,Dessert,1,5.68,Debit Card,2025-05-28 05:50:50,5,5.68
+144,4846,Fries,Starter,2,10.54,Credit Card,2025-04-04 06:25:55,6,5.27
+145,3025,Brownie,Dessert,4,14.35,Credit Card,2025-07-16 23:04:15,23,3.59
+146,7969,Burger,Main,4,13.99,Credit Card,2025-02-14 04:48:09,4,3.5
+147,5906,Fries,Starter,3,4.63,Credit Card,2025-06-02 10:35:36,10,1.54
+148,6116,Burger,Main,5,4.95,Online Payment,2025-02-11 02:48:19,2,0.99
+149,3655,Fries,Starter,1,6.07,Debit Card,2025-01-11 12:27:45,12,6.07
+150,6789,Brownie,Dessert,5,22.18,Cash,2025-06-14 14:56:50,14,4.44
+151,7824,Brownie,Dessert,5,9.88,Cash,2025-05-22 21:34:05,21,1.98
+152,7257,Pizza,Main,3,11.61,Debit Card,2025-04-01 15:08:15,15,3.87
+153,9301,Pasta,Main,1,17.89,Credit Card,2025-04-07 07:43:46,7,17.89
+154,3172,Cake,Dessert,1,4.57,Online Payment,2025-02-02 04:51:29,4,4.57
+155,4811,Salad,Starter,5,8.06,Cash,2025-01-03 06:06:56,6,1.61
+156,5358,Soup,Starter,4,5.53,Online Payment,2025-07-23 12:35:24,12,1.38
+157,3721,Ice Cream,Dessert,1,21.76,Online Payment,2025-01-26 04:04:59,4,21.76
+158,4472,Brownie,Dessert,1,24.96,Cash,2025-02-25 15:40:01,15,24.96
+159,9779,Pizza,Main,5,9.43,Online Payment,2025-01-22 08:47:12,8,1.89
+160,9053,Pizza,Main,4,16.4,Cash,2025-05-28 03:14:41,3,4.1
+161,4855,Cake,Dessert,2,4.09,Credit Card,2025-01-05 20:38:45,20,2.04
+162,5550,Pizza,Main,3,24.52,Debit Card,2025-07-28 21:27:09,21,8.17
+163,5788,Brownie,Dessert,3,3.84,Cash,2025-07-03 09:32:16,9,1.28
+164,2233,Cake,Dessert,3,17.26,Cash,2025-02-15 15:17:17,15,5.75
+165,9267,Brownie,Dessert,5,20.81,Cash,2025-01-12 06:36:13,6,4.16
+166,4233,Pizza,Main,3,7.71,Debit Card,2025-02-11 20:50:07,20,2.57
+167,4540,Burger,Main,4,21.64,Debit Card,2025-03-21 17:26:46,17,5.41
+168,9839,Salad,Starter,4,6.1,Debit Card,2025-03-03 02:35:23,2,1.52
+169,5544,Fries,Starter,2,10.24,Credit Card,2025-04-18 11:28:47,11,5.12
+170,9823,Salad,Starter,2,5.34,Cash,2025-07-23 20:49:56,20,2.67
+171,9154,Salad,Starter,3,22.49,Credit Card,2025-06-18 20:47:35,20,7.5
+172,9089,Pizza,Main,5,16.93,Online Payment,2025-04-06 14:37:59,14,3.39
+173,3162,Salad,Starter,5,21.15,Credit Card,2025-02-15 17:55:56,17,4.23
+174,7117,Cake,Dessert,1,3.02,Credit Card,2025-03-29 02:52:06,2,3.02
+175,6981,Soup,Starter,3,8.73,Debit Card,2025-07-22 17:23:06,17,2.91
+176,3769,Brownie,Dessert,1,20.54,Debit Card,2025-04-26 16:42:34,16,20.54
+177,2229,Burger,Main,1,17.97,Cash,2025-06-15 15:06:21,15,17.97
+178,5577,Pasta,Main,2,23.6,Cash,2025-02-08 12:12:53,12,11.8
+179,3343,Pizza,Main,2,3.76,Cash,2025-07-05 23:29:01,23,1.88
+180,9564,Pizza,Main,5,10.14,Cash,2025-05-30 22:52:14,22,2.03
+181,8109,Salad,Starter,2,15.56,Debit Card,2025-07-02 18:30:54,18,7.78
+182,8625,Cake,Dessert,5,22.96,Debit Card,2025-07-07 04:42:29,4,4.59
+183,2682,Pizza,Main,2,2.64,Online Payment,2025-02-05 17:47:23,17,1.32
+184,4212,Fries,Starter,5,15.29,Debit Card,2025-01-02 15:49:45,15,3.06
+185,7901,Soup,Starter,4,3.07,Debit Card,2025-01-10 21:51:21,21,0.77
+186,7092,Salad,Starter,3,3.13,Credit Card,2025-04-15 10:57:58,10,1.04
+187,5481,Pasta,Main,3,18.74,Online Payment,2025-02-05 23:19:00,23,6.25
+188,9566,Pasta,Main,1,23.91,Debit Card,2025-03-11 17:14:43,17,23.91
+189,2910,Soup,Starter,2,17.97,Online Payment,2025-02-02 11:53:09,11,8.98
+190,7489,Salad,Starter,4,22.14,Credit Card,2025-04-29 12:51:10,12,5.54
+191,2842,Pizza,Main,4,18.08,Credit Card,2025-06-27 17:59:36,17,4.52
+192,3744,Pizza,Main,3,7.77,Debit Card,2025-03-28 00:20:40,0,2.59
+193,6753,Fries,Starter,2,15.2,Debit Card,2025-06-03 05:28:54,5,7.6
+194,1868,Pizza,Main,4,11.07,Credit Card,2025-02-12 06:26:46,6,2.77
+195,9088,Soup,Starter,3,3.33,Online Payment,2025-05-15 11:37:30,11,1.11
+196,3605,Brownie,Dessert,1,4.58,Online Payment,2025-04-16 14:09:40,14,4.58
+197,9562,Cake,Dessert,1,4.19,Online Payment,2025-05-07 03:09:47,3,4.19
+198,6218,Fries,Starter,4,17.26,Credit Card,2025-05-19 13:00:37,13,4.32
+199,7705,Burger,Main,5,12.3,Online Payment,2025-02-11 03:19:15,3,2.46
+200,6266,Brownie,Dessert,2,18.78,Credit Card,2025-07-28 02:34:47,2,9.39
+201,5326,Burger,Main,3,2.42,Credit Card,2025-06-19 11:16:53,11,0.81
+202,4033,Brownie,Dessert,5,9.64,Online Payment,2025-06-28 07:30:50,7,1.93
+203,5951,Burger,Main,2,9.76,Credit Card,2025-08-12 17:00:52,17,4.88
+204,8851,Cake,Dessert,3,8.03,Cash,2025-07-10 21:53:03,21,2.68
+205,9659,Soup,Starter,1,19.13,Online Payment,2025-03-20 14:46:35,14,19.13
+206,5460,Pizza,Main,5,9.58,Credit Card,2025-05-03 18:38:26,18,1.92
+207,2891,Fries,Starter,1,19.41,Debit Card,2025-07-18 12:50:41,12,19.41
+208,5359,Ice Cream,Dessert,5,19.48,Cash,2025-01-05 08:03:06,8,3.9
+209,1510,Fries,Starter,5,7.5,Debit Card,2025-04-10 07:42:52,7,1.5
+210,4902,Pizza,Main,5,5.38,Debit Card,2025-04-30 09:21:28,9,1.08
+211,7960,Cake,Dessert,3,5.09,Cash,2025-01-04 06:48:05,6,1.7
+212,3327,Fries,Starter,1,19.11,Credit Card,2025-06-21 04:45:50,4,19.11
+213,1329,Burger,Main,1,20.63,Cash,2025-01-01 01:36:17,1,20.63
+214,4062,Ice Cream,Dessert,4,21.39,Online Payment,2025-05-31 23:14:05,23,5.35
+215,2598,Cake,Dessert,3,2.26,Cash,2025-05-19 09:12:52,9,0.75
+216,2342,Pasta,Main,4,18.54,Debit Card,2025-03-07 13:59:50,13,4.64
+217,2785,Pasta,Main,4,23.84,Online Payment,2025-05-19 12:24:51,12,5.96
+218,1312,Burger,Main,3,16.3,Online Payment,2025-03-01 23:54:53,23,5.43
+219,1792,Ice Cream,Dessert,4,7.15,Debit Card,2025-05-13 07:01:52,7,1.79
+220,5948,Cake,Dessert,1,11.95,Debit Card,2025-07-14 08:20:45,8,11.95
+221,6759,Pizza,Main,3,20.29,Cash,2025-03-06 17:30:51,17,6.76
+222,1947,Pizza,Main,1,12.15,Online Payment,2025-04-29 10:32:01,10,12.15
+223,3800,Ice Cream,Dessert,1,13.78,Debit Card,2025-03-02 18:17:17,18,13.78
+224,7768,Burger,Main,2,9.17,Online Payment,2025-05-18 12:15:16,12,4.58
+225,6706,Brownie,Dessert,5,9.32,Debit Card,2025-04-06 18:44:14,18,1.86
+226,2754,Cake,Dessert,3,6.01,Cash,2025-07-28 20:12:26,20,2.0
+227,8676,Burger,Main,3,11.5,Debit Card,2025-02-12 14:06:53,14,3.83
+228,2354,Fries,Starter,2,22.82,Cash,2025-07-30 16:06:45,16,11.41
+229,2660,Burger,Main,3,14.93,Credit Card,2025-04-03 19:30:06,19,4.98
+230,3502,Ice Cream,Dessert,3,23.47,Credit Card,2025-07-08 08:16:00,8,7.82
+231,9429,Pizza,Main,4,14.73,Online Payment,2025-01-16 23:15:16,23,3.68
+232,8675,Pasta,Main,3,6.38,Credit Card,2025-06-23 00:18:06,0,2.13
+233,8544,Ice Cream,Dessert,2,6.19,Online Payment,2025-04-22 14:02:08,14,3.1
+234,7586,Pasta,Main,4,7.76,Online Payment,2025-01-18 12:47:22,12,1.94
+235,4837,Salad,Starter,4,17.71,Debit Card,2025-05-04 13:34:04,13,4.43
+236,9922,Pasta,Main,5,16.28,Credit Card,2025-08-10 10:15:37,10,3.26
+237,1239,Fries,Starter,3,17.61,Cash,2025-03-23 00:51:35,0,5.87
+238,5344,Salad,Starter,1,12.71,Online Payment,2025-05-20 23:28:50,23,12.71
+239,2780,Fries,Starter,3,8.6,Credit Card,2025-07-14 13:51:16,13,2.87
+240,4352,Soup,Starter,5,2.51,Credit Card,2025-04-09 04:26:07,4,0.5
+241,5707,Brownie,Dessert,5,12.33,Debit Card,2025-03-01 18:55:59,18,2.47
+242,6776,Soup,Starter,5,22.33,Online Payment,2025-02-13 17:44:33,17,4.47
+243,9412,Cake,Dessert,2,18.29,Credit Card,2025-01-12 09:01:38,9,9.14
+244,4681,Fries,Starter,3,8.73,Credit Card,2025-02-09 23:48:12,23,2.91
+245,4115,Fries,Starter,1,8.92,Cash,2025-03-26 07:57:36,7,8.92
+246,8137,Burger,Main,5,22.71,Online Payment,2025-06-16 07:59:30,7,4.54
+247,7965,Cake,Dessert,5,6.64,Online Payment,2025-04-22 00:59:45,0,1.33
+248,4803,Ice Cream,Dessert,5,7.76,Online Payment,2025-04-17 12:31:41,12,1.55
+249,9593,Fries,Starter,5,12.02,Debit Card,2025-01-09 13:54:39,13,2.4
+250,6247,Pizza,Main,5,8.54,Debit Card,2025-01-11 05:34:39,5,1.71
+251,6030,Salad,Starter,1,20.33,Cash,2025-03-26 09:27:13,9,20.33
+252,3546,Ice Cream,Dessert,5,3.44,Credit Card,2025-08-13 23:44:23,23,0.69
+253,1425,Ice Cream,Dessert,3,24.52,Debit Card,2025-07-10 19:21:13,19,8.17
+254,1909,Soup,Starter,4,16.89,Credit Card,2025-02-21 23:08:41,23,4.22
+255,4165,Burger,Main,5,19.01,Cash,2025-01-26 01:02:43,1,3.8
+256,7976,Pizza,Main,4,4.07,Online Payment,2025-07-22 17:45:03,17,1.02
+257,5095,Cake,Dessert,3,18.92,Credit Card,2025-03-28 17:29:59,17,6.31
+258,7910,Salad,Starter,1,15.78,Online Payment,2025-01-18 18:55:13,18,15.78
+259,4183,Pizza,Main,2,7.16,Credit Card,2025-05-26 23:29:26,23,3.58
+260,7301,Fries,Starter,4,2.81,Credit Card,2025-01-24 10:51:26,10,0.7
+261,3565,Brownie,Dessert,3,12.74,Cash,2025-02-03 00:32:15,0,4.25
+262,2365,Cake,Dessert,4,16.17,Credit Card,2025-03-02 06:13:44,6,4.04
+263,4559,Fries,Starter,3,20.32,Cash,2025-07-13 12:15:31,12,6.77
+264,5831,Salad,Starter,1,6.23,Credit Card,2025-05-24 08:50:22,8,6.23
+265,3293,Burger,Main,5,6.91,Credit Card,2025-03-21 02:02:43,2,1.38
+266,2458,Burger,Main,2,18.83,Online Payment,2025-01-28 21:40:10,21,9.41
+267,6672,Brownie,Dessert,1,8.92,Debit Card,2025-02-05 01:29:55,1,8.92
+268,5547,Salad,Starter,1,20.57,Debit Card,2025-02-26 19:03:23,19,20.57
+269,4050,Fries,Starter,5,5.92,Online Payment,2025-01-31 10:05:26,10,1.18
+270,8255,Pasta,Main,5,20.85,Credit Card,2025-05-09 05:01:15,5,4.17
+271,1878,Pizza,Main,2,24.7,Debit Card,2025-04-30 21:17:26,21,12.35
+272,3188,Soup,Starter,4,11.67,Debit Card,2025-04-24 14:37:23,14,2.92
+273,4274,Burger,Main,4,8.19,Online Payment,2025-06-16 04:03:00,4,2.05
+274,4484,Pizza,Main,5,11.26,Cash,2025-05-30 11:32:08,11,2.25
+275,9578,Salad,Starter,2,2.08,Debit Card,2025-08-13 11:41:21,11,1.04
+276,8184,Brownie,Dessert,2,8.43,Debit Card,2025-01-07 05:36:19,5,4.22
+277,5559,Cake,Dessert,1,20.93,Debit Card,2025-04-13 02:12:07,2,20.93
+278,9674,Pizza,Main,4,23.01,Credit Card,2025-07-24 05:14:33,5,5.75
+279,6807,Fries,Starter,4,3.6,Credit Card,2025-03-02 16:09:22,16,0.9
+280,6918,Ice Cream,Dessert,3,11.34,Cash,2025-06-18 10:36:23,10,3.78
+281,6578,Fries,Starter,4,16.74,Cash,2025-01-29 18:05:24,18,4.18
+282,8280,Pizza,Main,2,22.99,Cash,2025-03-22 04:57:13,4,11.5
+283,6212,Burger,Main,1,18.24,Cash,2025-03-05 00:09:42,0,18.24
+284,4844,Fries,Starter,3,15.93,Credit Card,2025-05-30 05:29:53,5,5.31
+285,9816,Burger,Main,5,5.63,Cash,2025-06-13 03:41:49,3,1.13
+286,3339,Pasta,Main,3,20.01,Online Payment,2025-07-18 18:47:35,18,6.67
+287,9586,Pizza,Main,4,22.44,Online Payment,2025-02-21 09:55:21,9,5.61
+288,1055,Ice Cream,Dessert,5,3.97,Online Payment,2025-01-08 22:56:09,22,0.79
+289,3304,Pasta,Main,5,24.02,Online Payment,2025-06-07 16:06:02,16,4.8
+290,4961,Pizza,Main,5,17.0,Debit Card,2025-07-27 19:57:18,19,3.4
+291,3402,Pasta,Main,2,21.07,Cash,2025-02-04 08:47:41,8,10.54
+292,2513,Pizza,Main,1,3.89,Online Payment,2025-05-26 18:30:53,18,3.89
+293,5747,Ice Cream,Dessert,2,8.57,Credit Card,2025-04-10 12:57:23,12,4.28
+294,9319,Ice Cream,Dessert,4,14.17,Online Payment,2025-01-28 08:27:51,8,3.54
+295,6092,Fries,Starter,5,21.43,Cash,2025-07-11 04:42:09,4,4.29
+296,6389,Soup,Starter,5,14.74,Cash,2025-07-16 09:55:19,9,2.95
+297,7554,Pasta,Main,4,2.69,Credit Card,2025-01-12 07:18:52,7,0.67
+298,6939,Fries,Starter,1,6.67,Credit Card,2025-01-28 09:19:52,9,6.67
+299,1681,Pasta,Main,2,14.85,Debit Card,2025-08-11 18:18:02,18,7.42
+300,5080,Ice Cream,Dessert,2,3.79,Debit Card,2025-01-28 13:23:24,13,1.9
+301,2945,Pizza,Main,5,13.3,Cash,2025-02-01 03:46:08,3,2.66
+302,3193,Burger,Main,4,14.15,Online Payment,2025-01-13 07:45:25,7,3.54
+303,1270,Brownie,Dessert,2,4.1,Cash,2025-06-17 20:57:11,20,2.05
+304,8290,Soup,Starter,2,16.98,Credit Card,2025-03-20 14:17:09,14,8.49
+305,6279,Brownie,Dessert,1,23.87,Credit Card,2025-03-08 17:02:44,17,23.87
+306,6329,Burger,Main,3,3.26,Online Payment,2025-01-18 21:53:02,21,1.09
+307,5845,Soup,Starter,5,10.83,Credit Card,2025-04-12 00:03:30,0,2.17
+308,6490,Pizza,Main,5,4.09,Online Payment,2025-02-21 02:59:16,2,0.82
+309,2227,Brownie,Dessert,1,11.66,Online Payment,2025-03-01 22:30:33,22,11.66
+310,5913,Soup,Starter,2,6.12,Credit Card,2025-07-14 12:38:16,12,3.06
+311,6263,Salad,Starter,5,6.99,Cash,2025-03-14 06:35:59,6,1.4
+312,4937,Cake,Dessert,5,16.07,Credit Card,2025-02-15 00:38:57,0,3.21
+313,7016,Fries,Starter,5,9.0,Credit Card,2025-01-29 10:09:32,10,1.8
+314,7426,Soup,Starter,3,19.13,Debit Card,2025-03-22 14:22:43,14,6.38
+315,4296,Salad,Starter,1,13.44,Online Payment,2025-01-08 12:57:28,12,13.44
+316,9305,Cake,Dessert,1,5.14,Credit Card,2025-07-27 03:31:52,3,5.14
+317,4389,Fries,Starter,3,24.74,Debit Card,2025-03-10 15:57:50,15,8.25
+318,9369,Burger,Main,5,20.75,Credit Card,2025-06-15 23:04:21,23,4.15
+319,5293,Pizza,Main,3,19.29,Credit Card,2025-02-18 08:39:15,8,6.43
+320,6341,Pasta,Main,4,16.48,Cash,2025-01-20 20:30:07,20,4.12
+321,7046,Pasta,Main,2,13.69,Cash,2025-04-13 18:17:07,18,6.84
+322,8482,Cake,Dessert,1,17.95,Credit Card,2025-03-14 04:14:22,4,17.95
+323,1815,Brownie,Dessert,1,16.84,Online Payment,2025-05-22 14:10:37,14,16.84
+324,3912,Pasta,Main,3,4.5,Debit Card,2025-03-05 10:53:11,10,1.5
+325,2740,Soup,Starter,4,20.47,Online Payment,2025-07-20 02:22:00,2,5.12
+326,5509,Pizza,Main,3,17.18,Credit Card,2025-04-27 11:43:51,11,5.73
+327,7469,Fries,Starter,3,16.38,Cash,2025-01-20 21:57:48,21,5.46
+328,8216,Burger,Main,4,4.46,Cash,2025-07-03 04:25:23,4,1.12
+329,7631,Fries,Starter,1,18.78,Online Payment,2025-08-11 15:20:10,15,18.78
+330,1383,Cake,Dessert,2,23.5,Online Payment,2025-06-12 22:00:48,22,11.75
+331,6590,Soup,Starter,5,17.04,Debit Card,2025-03-29 16:25:41,16,3.41
+332,5766,Brownie,Dessert,5,6.02,Debit Card,2025-01-25 20:37:46,20,1.2
+333,6863,Fries,Starter,1,16.38,Debit Card,2025-03-27 12:16:48,12,16.38
+334,2443,Pizza,Main,1,5.37,Credit Card,2025-02-15 22:47:05,22,5.37
+335,7019,Burger,Main,4,21.44,Debit Card,2025-07-25 22:43:46,22,5.36
+336,8968,Pizza,Main,1,16.31,Online Payment,2025-03-23 15:16:35,15,16.31
+337,2795,Ice Cream,Dessert,1,4.6,Cash,2025-04-30 03:41:31,3,4.6
+338,7004,Pasta,Main,3,12.29,Online Payment,2025-05-11 10:45:50,10,4.1
+339,8828,Salad,Starter,1,13.11,Cash,2025-04-14 06:03:32,6,13.11
+340,5892,Cake,Dessert,5,22.63,Credit Card,2025-04-10 14:07:29,14,4.53
+341,8740,Cake,Dessert,5,12.26,Credit Card,2025-02-09 21:00:45,21,2.45
+342,5294,Burger,Main,3,11.86,Cash,2025-05-09 14:13:25,14,3.95
+343,2391,Salad,Starter,1,9.02,Debit Card,2025-01-04 01:09:15,1,9.02
+344,3639,Ice Cream,Dessert,1,9.7,Cash,2025-03-05 06:04:09,6,9.7
+345,6792,Soup,Starter,4,8.76,Online Payment,2025-03-18 13:25:29,13,2.19
+346,2330,Ice Cream,Dessert,1,10.11,Online Payment,2025-05-16 19:43:48,19,10.11
+347,3834,Fries,Starter,3,7.91,Cash,2025-02-08 04:06:24,4,2.64
+348,4060,Ice Cream,Dessert,4,13.71,Online Payment,2025-04-24 05:16:33,5,3.43
+349,6280,Ice Cream,Dessert,1,16.94,Cash,2025-07-15 23:05:07,23,16.94
+350,8460,Soup,Starter,5,24.88,Online Payment,2025-03-03 08:36:07,8,4.98
+351,8196,Brownie,Dessert,1,13.91,Online Payment,2025-04-09 17:49:36,17,13.91
+352,8927,Soup,Starter,1,18.17,Cash,2025-06-29 16:52:01,16,18.17
+353,4908,Ice Cream,Dessert,4,2.51,Online Payment,2025-01-28 14:45:09,14,0.63
+354,9888,Pasta,Main,1,13.86,Debit Card,2025-06-03 18:34:12,18,13.86
+355,4250,Brownie,Dessert,2,2.62,Credit Card,2025-03-05 10:31:03,10,1.31
+356,9625,Pizza,Main,1,16.55,Debit Card,2025-06-03 02:37:19,2,16.55
+357,1812,Burger,Main,4,22.68,Cash,2025-07-27 21:00:09,21,5.67
+358,9969,Fries,Starter,3,9.42,Debit Card,2025-06-07 09:10:16,9,3.14
+359,6634,Pasta,Main,5,24.87,Credit Card,2025-06-02 10:53:27,10,4.97
+360,2710,Pasta,Main,3,15.26,Credit Card,2025-06-05 20:32:22,20,5.09
+361,9737,Salad,Starter,1,9.07,Credit Card,2025-04-23 06:37:04,6,9.07
+362,9001,Pasta,Main,5,11.9,Online Payment,2025-06-04 21:40:50,21,2.38
+363,2723,Soup,Starter,5,12.25,Online Payment,2025-02-11 02:01:11,2,2.45
+364,8964,Pasta,Main,4,3.5,Online Payment,2025-07-31 12:30:26,12,0.88
+365,2894,Ice Cream,Dessert,2,18.21,Online Payment,2025-03-12 13:32:49,13,9.1
+366,2849,Brownie,Dessert,1,7.33,Cash,2025-01-21 11:10:17,11,7.33
+367,4870,Cake,Dessert,2,8.52,Online Payment,2025-01-25 07:34:14,7,4.26
+368,4224,Pasta,Main,4,24.36,Debit Card,2025-01-22 01:14:54,1,6.09
+369,3217,Brownie,Dessert,4,9.4,Debit Card,2025-06-11 14:28:13,14,2.35
+370,5467,Fries,Starter,2,6.3,Debit Card,2025-02-19 13:31:22,13,3.15
+371,1574,Salad,Starter,2,18.47,Credit Card,2025-07-08 16:06:00,16,9.24
+372,2799,Ice Cream,Dessert,1,13.62,Cash,2025-06-25 13:54:05,13,13.62
+373,7981,Fries,Starter,5,9.07,Credit Card,2025-04-24 00:36:36,0,1.81
+374,2085,Salad,Starter,5,6.46,Debit Card,2025-06-06 22:35:12,22,1.29
+375,1708,Burger,Main,1,8.13,Online Payment,2025-04-29 09:53:53,9,8.13
+376,2279,Pizza,Main,3,14.58,Credit Card,2025-02-27 17:15:58,17,4.86
+377,9513,Brownie,Dessert,2,9.81,Debit Card,2025-03-23 18:38:49,18,4.9
+378,1936,Burger,Main,1,7.43,Credit Card,2025-08-10 00:07:31,0,7.43
+379,9175,Cake,Dessert,4,16.02,Credit Card,2025-07-28 06:31:06,6,4.0
+380,1263,Pizza,Main,1,19.62,Online Payment,2025-04-29 19:17:22,19,19.62
+381,7725,Pizza,Main,2,5.31,Credit Card,2025-01-23 14:59:47,14,2.66
+382,5133,Burger,Main,4,3.18,Cash,2025-01-16 05:47:36,5,0.8
+383,3356,Fries,Starter,4,12.8,Debit Card,2025-06-05 19:11:21,19,3.2
+384,9879,Ice Cream,Dessert,3,4.05,Cash,2025-06-15 05:15:23,5,1.35
+385,7792,Salad,Starter,1,6.8,Debit Card,2025-07-14 14:41:50,14,6.8
+386,6272,Ice Cream,Dessert,2,3.8,Online Payment,2025-08-03 20:50:56,20,1.9
+387,7194,Pasta,Main,5,18.18,Cash,2025-02-27 13:51:15,13,3.64
+388,4195,Brownie,Dessert,1,21.71,Debit Card,2025-03-03 22:26:19,22,21.71
+389,7535,Salad,Starter,2,22.45,Cash,2025-04-08 09:28:37,9,11.22
+390,2318,Soup,Starter,5,13.95,Debit Card,2025-03-12 07:38:41,7,2.79
+391,7659,Pasta,Main,1,16.06,Cash,2025-08-06 17:35:34,17,16.06
+392,8279,Burger,Main,2,12.61,Credit Card,2025-08-04 00:41:21,0,6.3
+393,4525,Salad,Starter,5,23.15,Credit Card,2025-03-17 09:05:44,9,4.63
+394,5166,Ice Cream,Dessert,1,11.52,Credit Card,2025-01-12 08:32:52,8,11.52
+395,5188,Fries,Starter,5,17.43,Online Payment,2025-06-24 16:22:37,16,3.49
+396,9748,Cake,Dessert,3,24.03,Credit Card,2025-07-04 17:02:58,17,8.01
+397,5520,Pasta,Main,2,7.19,Credit Card,2025-03-29 13:20:53,13,3.6
+398,4959,Salad,Starter,3,11.61,Cash,2025-04-20 22:52:11,22,3.87
+399,9101,Burger,Main,3,4.78,Online Payment,2025-07-28 00:33:12,0,1.59
+400,5098,Pasta,Main,5,10.46,Debit Card,2025-07-30 11:33:27,11,2.09
+401,1084,Pizza,Main,4,22.41,Online Payment,2025-03-24 01:48:12,1,5.6
+402,7476,Salad,Starter,4,22.46,Cash,2025-04-28 20:25:12,20,5.62
+403,1066,Fries,Starter,2,22.97,Debit Card,2025-07-06 08:10:00,8,11.48
+404,1388,Cake,Dessert,4,22.78,Cash,2025-06-13 15:22:13,15,5.7
+405,8526,Salad,Starter,1,15.84,Cash,2025-06-17 21:22:22,21,15.84
+406,5252,Fries,Starter,2,24.51,Cash,2025-07-27 11:06:52,11,12.26
+407,9798,Cake,Dessert,5,10.53,Cash,2025-04-17 18:30:55,18,2.11
+408,2065,Burger,Main,4,19.86,Online Payment,2025-01-02 10:36:15,10,4.96
+409,5103,Brownie,Dessert,3,13.97,Online Payment,2025-05-09 18:52:06,18,4.66
+410,6685,Brownie,Dessert,1,17.35,Debit Card,2025-06-24 00:55:41,0,17.35
+411,3640,Pasta,Main,5,14.17,Online Payment,2025-07-24 16:57:38,16,2.83
+412,8700,Pizza,Main,1,6.27,Credit Card,2025-06-08 12:54:59,12,6.27
+413,5416,Brownie,Dessert,4,12.91,Online Payment,2025-05-03 05:15:06,5,3.23
+414,6070,Cake,Dessert,3,14.89,Online Payment,2025-03-22 07:05:56,7,4.96
+415,8560,Pizza,Main,1,20.26,Credit Card,2025-08-07 08:55:03,8,20.26
+416,3609,Salad,Starter,2,15.5,Cash,2025-03-08 23:54:03,23,7.75
+417,7628,Burger,Main,2,22.54,Credit Card,2025-05-14 08:41:50,8,11.27
+418,1496,Fries,Starter,5,20.81,Credit Card,2025-05-27 19:58:48,19,4.16
+419,2966,Ice Cream,Dessert,2,8.85,Credit Card,2025-08-11 14:55:51,14,4.42
+420,1057,Soup,Starter,5,5.12,Credit Card,2025-04-08 03:59:14,3,1.02
+421,7424,Cake,Dessert,1,2.51,Credit Card,2025-03-16 09:13:45,9,2.51
+422,3765,Cake,Dessert,3,7.48,Online Payment,2025-07-16 13:38:21,13,2.49
+423,9130,Fries,Starter,4,18.67,Online Payment,2025-02-10 07:53:11,7,4.67
+424,7532,Brownie,Dessert,4,23.76,Online Payment,2025-08-10 19:33:18,19,5.94
+425,5614,Pizza,Main,5,8.86,Cash,2025-05-04 09:08:25,9,1.77
+426,2647,Fries,Starter,4,21.58,Debit Card,2025-05-01 12:21:57,12,5.4
+427,4367,Cake,Dessert,5,4.4,Cash,2025-04-05 14:19:36,14,0.88
+428,3517,Cake,Dessert,2,19.52,Cash,2025-04-06 03:15:29,3,9.76
+429,8008,Pizza,Main,1,10.08,Online Payment,2025-07-22 06:25:08,6,10.08
+430,4569,Burger,Main,4,19.73,Credit Card,2025-03-14 09:32:22,9,4.93
+431,9207,Brownie,Dessert,4,13.24,Cash,2025-02-13 01:16:21,1,3.31
+432,1177,Soup,Starter,5,2.44,Cash,2025-04-07 13:48:37,13,0.49
+433,1489,Ice Cream,Dessert,4,10.0,Cash,2025-01-02 15:46:54,15,2.5
+434,5324,Pizza,Main,1,22.59,Online Payment,2025-01-24 19:52:44,19,22.59
+435,9744,Ice Cream,Dessert,5,9.69,Online Payment,2025-05-29 12:50:23,12,1.94
+436,3312,Fries,Starter,2,21.63,Online Payment,2025-05-03 15:11:37,15,10.82
+437,2859,Soup,Starter,5,23.02,Cash,2025-03-29 13:31:35,13,4.6
+438,7900,Pizza,Main,4,3.61,Online Payment,2025-03-11 12:11:32,12,0.9
+439,6017,Pasta,Main,4,20.7,Credit Card,2025-07-06 14:32:40,14,5.18
+440,9855,Brownie,Dessert,5,3.58,Credit Card,2025-05-02 07:51:07,7,0.72
+441,4718,Pizza,Main,1,5.11,Credit Card,2025-04-28 03:34:16,3,5.11
+442,2144,Cake,Dessert,5,13.65,Cash,2025-07-10 03:21:01,3,2.73
+443,4700,Pizza,Main,4,18.38,Online Payment,2025-07-21 22:05:41,22,4.6
+444,4013,Pizza,Main,4,17.87,Debit Card,2025-05-25 14:25:29,14,4.47
+445,6920,Fries,Starter,3,17.36,Cash,2025-06-07 11:18:33,11,5.79
+446,3164,Ice Cream,Dessert,3,14.01,Debit Card,2025-05-04 03:28:04,3,4.67
+447,9913,Fries,Starter,2,18.8,Debit Card,2025-04-30 05:04:46,5,9.4
+448,1402,Brownie,Dessert,4,15.75,Credit Card,2025-03-12 14:07:38,14,3.94
+449,7920,Soup,Starter,1,6.65,Debit Card,2025-06-14 20:05:22,20,6.65
+450,3680,Brownie,Dessert,4,24.79,Cash,2025-05-22 19:51:58,19,6.2
+451,8767,Pizza,Main,2,3.25,Cash,2025-06-02 23:01:30,23,1.62
+452,8243,Fries,Starter,4,6.04,Debit Card,2025-08-12 23:49:58,23,1.51
+453,9450,Salad,Starter,3,22.03,Online Payment,2025-07-14 12:55:33,12,7.34
+454,9927,Pasta,Main,2,17.57,Debit Card,2025-03-24 20:55:14,20,8.78
+455,2141,Pizza,Main,3,23.69,Debit Card,2025-06-17 11:43:21,11,7.9
+456,8174,Pasta,Main,2,7.19,Credit Card,2025-04-06 05:47:27,5,3.6
+457,1595,Cake,Dessert,5,19.21,Cash,2025-04-27 08:08:06,8,3.84
+458,6626,Salad,Starter,1,21.57,Cash,2025-04-20 13:58:42,13,21.57
+459,5816,Fries,Starter,2,4.4,Debit Card,2025-02-07 22:54:18,22,2.2
+460,8483,Ice Cream,Dessert,4,16.21,Online Payment,2025-03-05 20:27:56,20,4.05
+461,4002,Ice Cream,Dessert,4,12.85,Credit Card,2025-04-24 09:40:02,9,3.21
+462,9294,Salad,Starter,4,17.29,Debit Card,2025-06-15 06:59:57,6,4.32
+463,8884,Pizza,Main,3,9.64,Debit Card,2025-05-30 16:30:12,16,3.21
+464,4478,Soup,Starter,1,12.99,Online Payment,2025-06-27 00:46:31,0,12.99
+465,8875,Brownie,Dessert,2,20.3,Online Payment,2025-04-16 04:11:26,4,10.15
+466,3775,Burger,Main,5,14.54,Debit Card,2025-07-18 12:26:07,12,2.91
+467,6805,Fries,Starter,1,16.32,Credit Card,2025-01-29 03:45:58,3,16.32
+468,8360,Brownie,Dessert,4,19.7,Debit Card,2025-02-03 00:37:12,0,4.92
+469,1955,Cake,Dessert,2,8.64,Online Payment,2025-05-11 21:18:37,21,4.32
+470,5940,Pizza,Main,1,13.85,Online Payment,2025-08-10 02:16:39,2,13.85
+471,4403,Soup,Starter,2,24.01,Cash,2025-03-27 08:24:22,8,12.0
+472,2578,Soup,Starter,1,24.64,Cash,2025-02-05 00:37:28,0,24.64
+473,9772,Brownie,Dessert,5,2.81,Debit Card,2025-04-20 18:49:39,18,0.56
+474,1326,Pizza,Main,3,21.3,Online Payment,2025-03-31 19:58:00,19,7.1
+475,2047,Ice Cream,Dessert,2,4.24,Credit Card,2025-05-05 04:18:27,4,2.12
+476,5946,Ice Cream,Dessert,1,12.57,Credit Card,2025-02-11 01:52:32,1,12.57
+477,6314,Burger,Main,4,9.64,Cash,2025-05-17 01:26:05,1,2.41
+478,6686,Burger,Main,2,6.44,Debit Card,2025-08-04 07:20:19,7,3.22
+479,1439,Brownie,Dessert,5,7.94,Debit Card,2025-04-14 02:26:51,2,1.59
+480,9936,Salad,Starter,2,15.76,Credit Card,2025-02-24 01:19:37,1,7.88
+481,3280,Ice Cream,Dessert,4,2.06,Cash,2025-04-18 01:57:04,1,0.52
+482,9997,Soup,Starter,1,4.58,Debit Card,2025-01-11 00:23:42,0,4.58
+483,5387,Soup,Starter,1,16.58,Cash,2025-04-20 02:29:39,2,16.58
+484,5318,Burger,Main,5,2.15,Credit Card,2025-06-10 13:33:38,13,0.43
+485,2035,Pasta,Main,5,12.83,Credit Card,2025-03-06 03:34:16,3,2.57
+486,6151,Ice Cream,Dessert,2,13.64,Online Payment,2025-07-19 03:04:58,3,6.82
+487,9414,Fries,Starter,4,15.55,Cash,2025-08-13 15:50:55,15,3.89
+488,6635,Pizza,Main,4,21.66,Credit Card,2025-07-12 09:30:50,9,5.42
+489,6244,Burger,Main,1,5.86,Debit Card,2025-06-25 18:16:54,18,5.86
+490,2902,Brownie,Dessert,4,20.26,Credit Card,2025-07-03 20:17:22,20,5.07
+491,8786,Ice Cream,Dessert,2,2.27,Debit Card,2025-06-15 17:21:24,17,1.14
+492,2814,Pizza,Main,1,8.5,Debit Card,2025-01-10 23:10:29,23,8.5
+493,5227,Soup,Starter,4,13.64,Online Payment,2025-02-12 18:13:14,18,3.41
+494,6096,Brownie,Dessert,1,2.59,Online Payment,2025-07-09 08:52:16,8,2.59
+495,6323,Pizza,Main,1,21.31,Cash,2025-01-15 19:21:02,19,21.31
+496,9836,Soup,Starter,3,15.99,Debit Card,2025-07-15 15:00:19,15,5.33
+497,1202,Pasta,Main,2,8.54,Credit Card,2025-08-03 23:47:28,23,4.27
+498,7876,Soup,Starter,5,20.54,Credit Card,2025-07-23 08:10:06,8,4.11
+499,1509,Ice Cream,Dessert,2,18.86,Online Payment,2025-08-09 05:11:27,5,9.43
